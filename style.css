@@ -1,0 +1,703 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background: #0B0B0F;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+}
+
+.heading {
+  width: 100%;
+  font-family: "Orbitron", sans-serif;
+  letter-spacing: px;
+  text-align: center;
+  margin: 20px 0px;
+}
+
+h2 {
+  font-family: "Orbitron", sans-serif;
+}
+
+h5 {
+  font-family: "Chakre petch", sans-serif;
+}
+
+input {
+  width: 100%;
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+  margin: 0px 20px;
+}
+
+.mms{
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  
+  width: 100%;
+  grid-template-columns: 1fr;
+}
+
+.beast{
+  width: 400px;
+  height: 305px;
+  border: 1px solid #C1123F;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.beast button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid #C1123F;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.beast button:hover {
+  background-color: #C1123F;
+}
+
+.top {
+  width: 400px;
+  height: 365px;
+  border: 1px solid rgb(106, 106, 255);
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.top button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid rgb(106, 106, 255);
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.top button:hover {
+  background-color: rgb(106, 106, 255);
+}
+
+.megumi {
+  width: 400px;
+  height: 305px;
+  border: 1px solid white;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+
+.megumi button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.megumi button:hover {
+  background-color: white;
+  color: black;
+}
+
+.sage {
+  width: 400px;
+  height: 365px;
+  border: 1px solid rgb(87, 177, 167);
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.sage button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid rgb(87, 177, 167);
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.sage button:hover {
+  background-color: rgb(87, 177, 167);
+  color: black;
+}
+
+.iyiola {
+  width: 400px;
+  height: 240px;
+  border: 1px solid white;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+
+.iyiola button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.iyiola button:hover {
+  background-color: white;
+  color: black;
+}
+
+.angel {
+  width: 400px;
+  height: 365px;
+  border: 1px solid blue;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.angel button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid blue;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.angel button:hover {
+  background-color: blue;
+}
+
+.mayor {
+  width: 400px;
+  height: 240px;
+  border: 1px solid red;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.mayor button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid red;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.mayor .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid red;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.mayor button:hover {
+  background-color: red;
+}
+
+.eclipse {
+  width: 400px;
+  height: 240px;
+  border: 1px solid rgb(106, 106, 255);
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.eclipse button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid rgb(106, 106, 255);
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.eclipse .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid rgb(106, 106, 255);
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.eclipse button:hover {
+  background-color: rgb(106, 106, 255);
+}
+
+.blaq {
+  width: 400px;
+  height: 240px;
+  border: 1px solid white;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.blaq button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.blaq .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid white;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.blaq button:hover {
+  background-color: white;
+  color: black;
+}
+
+.telfar {
+  width: 400px;
+  height: 240px;
+  border: 1px solid rgb(87, 177, 167);
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.telfar button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid rgb(87, 177, 167);
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.telfar .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid rgb(87, 177, 167);
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.telfar button:hover {
+  background-color: rgb(87, 177, 167);
+}
+
+.hazemedia {
+  width: 400px;
+  height: 240px;
+  border: 1px solid white;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.hazemedia button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.hazemedia .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid white;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.hazemedia button:hover {
+  background-color: white;
+  color: black;
+}
+
+.ojay {
+  width: 400px;
+  height: 240px;
+  border: 1px solid blue;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.ojay button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid blue;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.ojay .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid blue;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.ojay button:hover {
+  background-color: blue;
+}
+
+.prime {
+  width: 400px;
+  height: 240px;
+  border: 1px solid red;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.prime button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid red;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.prime .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid red;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.prime button:hover {
+  background-color: red;
+}
+
+.astar {
+  width: 400px;
+  height: 240px;
+  border: 1px solid rgb(106, 106, 255);
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.astar button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid rgb(106, 106, 255);
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.astar .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid rgb(106, 106, 255);
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.astar button:hover {
+  background-color: rgb(106, 106, 255);
+}
+
+.sanse {
+  width: 400px;
+  height: 240px;
+  border: 1px solid white;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.sanse button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.sanse .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid white;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.sanse button:hover {
+  background-color: white;
+}
+
+.otega {
+  width: 400px;
+  height: 240px;
+  border: 1px solid rgb(87, 177, 167);
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.otega button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid rgb(87, 177, 167);
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.otega .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid rgb(87, 177, 167);
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.otega button:hover {
+  background-color: rgb(87, 177, 167);
+}
+
+.kelly {
+  width: 400px;
+  height: 240px;
+  border: 1px solid white;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.kelly button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.kelly .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid white;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.kelly button:hover {
+  background-color: white;
+}
+
+.rommy {
+  width: 400px;
+  height: 240px;
+  border: 1px solid blue;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.rommy button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid blue;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.rommy .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid blue;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.rommy button:hover {
+  background-color: blue;
+}
+
+.xaint {
+  width: 400px;
+  height: 240px;
+  border: 1px solid red;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+  background: #14141A;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+.xaint button {
+  width: 260px;
+  height: 45px;
+  background-color: transparent;
+  border: 1px solid red;
+  border-radius: 10px;
+  color: white;
+  margin-top: 18px;
+}
+
+.xaint .img-text {
+  margin-bottom: 10px;
+  font-family: "Orbitron";
+  width: 90px;
+  height: 90px;
+  border: 1px solid red;
+  border-radius: 50px;
+  font-size: 65px;
+  justify-self: center;
+}
+
+.xaint button:hover {
+  background-color: red;
+}
+
+img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50px;
+}
+
+@media (min-width: 1024px) {
+  .mms {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .beast {
+    height: 365px;
+  }
+  .megumi {
+    height: 365px;
+  }
+  .iyiola {
+    height: 365px;
+  }
+}
